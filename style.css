@@ -1,0 +1,191 @@
+.Deutsch,.Englisch, .Italienisch, .Persisch, .Französisch, .Türkisch{
+    display: inline-block;
+    border: 2px solid rgb(31, 136, 148);
+    padding: 10px 20px;
+    text-decoration: none;
+    color: black;
+    margin-left: 30px;
+    border-radius: 10px;
+    
+
+}
+.Deutsch:hover{
+    color: #007db2;
+    border-color: rgb(110, 176, 239);
+    background-color: aliceblue;
+
+}
+.Englisch:hover{
+    color: #007db2;
+    border-color: rgb(110, 176, 239);
+    background-color: aliceblue;
+}
+.Italienisch:hover{
+    color: #007db2;
+    border-color: rgb(110, 176, 239);
+    background-color: aliceblue;
+}
+.Persisch:hover{
+    color: #007db2;
+    border-color: rgb(110, 176, 239);
+    background-color: aliceblue;
+}
+.Französisch:hover{
+    color: #007db2;
+    border-color: rgb(110, 176, 239);
+    background-color: aliceblue;
+}
+.Türkisch:hover{
+    color: #007db2;
+    border-color: rgb(110, 176, 239);
+    background-color: aliceblue;
+}
+
+
+.Englisch:hover{
+    color: #007db2;
+    border-color: rgb(110, 176, 239);
+    background-color: aliceblue;
+}
+
+
+
+
+
+
+.all{
+    background-color: rgb(240, 191, 99);
+    height: 230px;
+
+}
+    
+
+.aAll{
+    display: block;
+    margin-top: 40px;
+}
+.in1{
+    margin-left: 290px;
+    border-color: #007db2;
+    border-width: 1px;
+    width: 400px;
+    height: 40px;
+    text-align: center;
+}
+.h1{
+    display: block;
+    margin-left: 10px;
+
+}
+.dall{
+    margin-left: 10px;
+    display: inline-block;
+}
+.dall .box{
+      background-color: black;
+      width: 36px;
+      height: 6px;
+      margin: 6px 0px;
+      border-radius: 3px;
+
+}
+.dchang .box1{
+    transform: translate(0, 11px) rotate(-45deg);
+}
+.dchang .box2{
+    opacity: 0;
+}
+.dchang .box3{
+    transform: translate(0, -11px) rotate(45deg);
+}
+.menu{
+    display: none;
+    position: absolute;
+    top: 50px;
+    left: 20px;
+    background-color: #e7ecee;
+    width: 400px;
+    height: 600px;
+    border-radius: 3px;
+    
+}
+.menu.show{
+    display: block;
+}
+.überuns,.fragen, .kontakt{
+    color: black;
+    font-size: 30px;
+    text-decoration: none;
+    display: block;
+    margin-top: 80px;
+    margin-left: 10px;
+    
+
+}
+.fragen{
+    margin-top: 20px;
+}
+.kontakt:hover{
+    color: #007db2;
+    border: #088bbe;
+}
+.fragen:hover{
+    color: #007db2;
+    border: #088bbe;
+}
+
+.überuns:hover{
+    color: #007db2;
+    border: #088bbe;
+}
+
+
+/* Bücher und ihre Geschichte anfang! */
+
+.bücher_und_Geschite{
+    display: inline-block;
+    width: 45%;
+    height: auto;
+    margin-right: 20px;
+    margin-left: 30px;
+
+}
+.bücher_und_Geschite2{
+    display: inline-block;
+    width: 45%;
+    height: auto;
+    margin-left: 30px;
+}
+
+
+.bücher_und_Geschite_p{
+    width: 45%;
+   margin-left: 30px;
+    display: inline-block;
+}
+.bücher_und_Geschite2_p{
+    width: 45%;
+    margin-left: 45px;
+    display: inline-block;
+}
+/* Bücher und ihre Geschichte anfang! */
+.formparagraf{
+    background-color: #006600;
+    height: 800px;
+    width: 100%;
+    margin-top: 90px;
+}
+
+.paragraf{
+       display: inline-block;
+       margin-left: 60px;
+       color: white;
+}
+.paragraf1{
+    display: inline-block;
+    margin-left: 20px;
+    color: white;
+}
+
+
+

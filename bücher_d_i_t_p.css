@@ -1,0 +1,396 @@
+.Deutsch{
+    margin-top: 80px;
+}
+
+
+.d1, .d2, .d3, .d4, .d5{
+    width: 200px;
+    height: 200px;
+    margin-left: 30px;
+}
+.d6, .d7, .d8, .d9, .d10{
+    width: 200px;
+    height: 200px;
+    margin-left: 30px;
+}
+
+ 
+.d3{
+    display: inline-block;
+    width: 200px;
+    margin-left: 30px;
+
+}
+
+
+.fr1d, .fr2d, .fr3d,.fr4d,.fr5d{
+    display: inline-block;
+    width: 200px;
+    margin-left: 30px;
+    line-height: 0.2;
+}
+.a1d{
+     
+     width: 200px;
+     margin-left: 30px;
+     margin-right: auto;
+}
+.a2d{
+
+width: 200px;
+margin-left: 185px;
+margin-right: auto;
+}
+.a3d{
+ margin-left:185px ;
+ margin-right: auto;
+ width: 200px;
+}
+.a4d{
+ margin-left: 185px;
+ margin-right: auto;
+ width: 200px;
+}
+.a5d{
+margin-left: 185px;
+margin-right: auto;
+width: 200px;
+}
+.spas{
+    margin-bottom: 150px;
+}
+
+/* Deutsch fertig*/
+
+
+/* Englisch anfang! */
+
+.Englisch{
+    margin-top: 80px;
+}
+
+
+.e1, .e2, .e3, .e4, .e5{
+    width: 200px;
+    height: 200px;
+    margin-left: 30px;
+}
+.e6, .e7, .e8, .e9, .e10{
+    width: 200px;
+    height: 200px;
+    margin-left: 30px;
+}
+
+ 
+.e3{
+    display: inline-block;
+    width: 200px;
+    margin-left: 30px;
+
+}
+
+
+.fr1e, .fr2e, .fr3e,.fr4e,.fr5e{
+    display: inline-block;
+    width: 200px;
+    margin-left: 30px;
+    line-height: 0.2;
+}
+.a1e{
+     
+     width: 200px;
+     margin-left: 30px;
+     margin-right: auto;
+}
+.a2e{
+
+width: 200px;
+margin-left: 185px;
+margin-right: auto;
+}
+.a3e{
+ margin-left:185px ;
+ margin-right: auto;
+ width: 200px;
+}
+.a4e{
+ margin-left: 185px;
+ margin-right: auto;
+ width: 200px;
+}
+.a5e{
+margin-left: 185px;
+margin-right: auto;
+width: 200px;
+}
+.spas{
+    margin-bottom: 150px;
+}
+/* Englisch fertig! */
+
+/* Französisch anfang! */
+
+.Französisch{
+    margin-top: 80px;
+}
+
+
+.f1, .f2, .f3, .f4, .f5{
+    width: 200px;
+    height: 200px;
+    margin-left: 30px;
+}
+.f6, .f7, .f8, .f9, .f10{
+    width: 200px;
+    height: 200px;
+    margin-left: 30px;
+}
+
+ 
+.f3{
+    display: inline-block;
+    width: 200px;
+    margin-left: 30px;
+
+}
+
+
+.fr1f, .fr2f, .fr3f,.fr4f,.fr5f{
+    display: inline-block;
+    width: 200px;
+    margin-left: 30px;
+    line-height: 0.2;
+}
+.a1f{
+     
+     width: 200px;
+     margin-left: 30px;
+     margin-right: auto;
+}
+.a2f{
+
+width: 200px;
+margin-left: 185px;
+margin-right: auto;
+}
+.a3f{
+ margin-left:185px ;
+ margin-right: auto;
+ width: 200px;
+}
+.a4f{
+ margin-left: 185px;
+ margin-right: auto;
+ width: 200px;
+}
+.a5f{
+margin-left: 185px;
+margin-right: auto;
+width: 200px;
+}
+.spas{
+    margin-bottom: 150px;
+}
+
+/* Französisch fertig! */
+
+/* Persisch anfang! */
+
+.Persisch{
+    margin-top: 80px;
+}
+
+
+.p1, .p2, .p3, .p4, .p5{
+    width: 200px;
+    height: 200px;
+    margin-left: 30px;
+}
+.p6, .p7, .p8, .p9, .p10{
+    width: 200px;
+    height: 200px;
+    margin-left: 30px;
+}
+
+ 
+.p3{
+    display: inline-block;
+    width: 200px;
+    margin-left: 30px;
+
+}
+
+
+.fr1p, .fr2p, .fr3p,.fr4p,.fr5p{
+    display: inline-block;
+    width: 200px;
+    margin-left: 30px;
+    line-height: 0.2;
+}
+.a1p{
+     
+     width: 200px;
+     margin-left: 30px;
+     margin-right: auto;
+}
+.a2p{
+
+width: 200px;
+margin-left: 185px;
+margin-right: auto;
+}
+.a3p{
+ margin-left:185px ;
+ margin-right: auto;
+ width: 200px;
+}
+.a4p{
+ margin-left: 185px;
+ margin-right: auto;
+ width: 200px;
+}
+.a5p{
+margin-left: 185px;
+margin-right: auto;
+width: 200px;
+}
+.spas{
+    margin-bottom: 150px;
+}
+/* Persisch fertig! */
+
+/* Türkisch anfang! */
+
+.Türkisch{
+    margin-top: 80px;
+}
+
+
+.t1, .t2, .t3, .t4, .t5{
+    width: 200px;
+    height: 200px;
+    margin-left: 30px;
+}
+.t6, .t7, .t8, .t9, .t10{
+    width: 200px;
+    height: 200px;
+    margin-left: 30px;
+}
+
+ 
+.t3{
+    display: inline-block;
+    width: 200px;
+    margin-left: 30px;
+
+}
+
+
+.fr1t, .fr2t, .fr3t,.fr4t,.fr5t{
+    display: inline-block;
+    width: 200px;
+    margin-left: 30px;
+    line-height: 0.2;
+}
+.a1t{
+     
+     width: 200px;
+     margin-left: 30px;
+     margin-right: auto;
+}
+.a2t{
+
+width: 200px;
+margin-left: 185px;
+margin-right: auto;
+}
+.a3t{
+ margin-left:185px ;
+ margin-right: auto;
+ width: 200px;
+}
+.a4t{
+ margin-left: 185px;
+ margin-right: auto;
+ width: 200px;
+}
+.a5t{
+margin-left: 185px;
+margin-right: auto;
+width: 200px;
+}
+.spas{
+    margin-bottom: 150px;
+}
+
+/* Türkisch fertig! */
+
+/* Italienisch anfang! */
+
+.Italienisch{
+    margin-top: 80px;
+}
+
+
+.i1, .i2, .i3, .i4, .i5{
+    width: 200px;
+    height: 200px;
+    margin-left: 30px;
+}
+.i6, .i7, .i8, .i9, .i10{
+    width: 200px;
+    height: 200px;
+    margin-left: 30px;
+}
+
+ 
+.i3{
+    display: inline-block;
+    width: 200px;
+    margin-left: 30px;
+
+}
+
+
+.fr1i, .fr2i, .fr3i,.fr4i,.fr5i{
+    display: inline-block;
+    width: 200px;
+    margin-left: 30px;
+    line-height: 0.2;
+}
+.a1i{
+     
+     width: 200px;
+     margin-left: 30px;
+     margin-right: auto;
+}
+.a2i{
+
+width: 200px;
+margin-left: 185px;
+margin-right: auto;
+}
+.a3i{
+ margin-left:185px ;
+ margin-right: auto;
+ width: 200px;
+}
+.a4i{
+ margin-left: 185px;
+ margin-right: auto;
+ width: 200px;
+}
+.a5i{
+margin-left: 185px;
+margin-right: auto;
+width: 200px;
+}
+.spas{
+    margin-bottom: 150px;
+}
+
+/* Italienisch fertig! */
+
+
+
+

@@ -1,0 +1,210 @@
+.bild1, .bild2, .bild3{
+    height: 360px;
+    width: 360px;
+    display: inline-block;
+    margin-left: 40px;
+    border-radius: 8px;
+}
+.bild-h{
+    margin-top: 50px;
+    display: block;
+}
+.hbild1, .h1bild1, .hbild2, .h1bild2, .hbild3, .h1bild3{
+    display: inline-block;
+}
+.hbild1{
+    margin-left: 40px;
+    margin-right: 30px;
+}
+.hbild2{
+    margin-left: 209px;
+    margin-right: 30px;
+}  
+.hbild3{
+    margin-left: 275px;
+    margin-right: 30px;
+}
+
+
+
+
+
+.a1bild1{
+    margin-left: 65px;
+    margin-right: 30;
+}
+.a1bild2{
+    margin-left: 300px;
+    margin-right: 30;
+}
+.a1bild3{
+    margin-left: 340px;
+    margin-right: 30;
+}
+/* bild ferig*/
+
+/* Programmieren*/
+
+.Programmieren{
+    margin-top: 80px;
+}
+.pythonp{
+    display: inline-block;
+    width: 200px;
+    margin-left: 20px;
+
+}
+
+.python, .js, .cplas, .node, .sql{
+    width: 200px;
+    height: 200px;
+    margin-left: 30px;
+}
+
+ .jsp{
+    display: inline-block;
+    width: 200px;
+    margin-left: 30px;
+}
+.cplasp{
+    display: inline-block;
+    width: 200px;
+    margin-left: 30px;
+
+}
+.nodep{
+     display: inline-block;
+    width: 200px;
+    margin-left: 30px;
+}
+.sqlp{
+    display: inline-block;
+    width: 200px;
+    margin-left: 30px;
+}
+
+.fr1, .fr2, .fr3,.fr4,.fr5{
+    display: inline-block;
+    width: 200px;
+    margin-left: 30px;
+    line-height: 0.2;
+}
+.a1{
+     
+     width: 200px;
+     margin-left: 30px;
+     margin-right: auto;
+}
+.a2{
+
+width: 200px;
+margin-left: 185px;
+margin-right: auto;
+}
+.a3{
+ margin-left:185px ;
+ margin-right: auto;
+ width: 200px;
+}
+.a4{
+ margin-left: 185px;
+ margin-right: auto;
+ width: 200px;
+}
+.a5{
+margin-left: 185px;
+margin-right: auto;
+width: 200px;
+}
+/* programieren fretig*/
+
+/* mathe*/
+
+.Mathe{
+    margin-top: 80px;
+}
+.funktionpp{
+    display: inline-block;
+    width: 200px;
+    margin-left: 20px;
+
+}
+
+.funktion, .giometrig, .gleichung, .integral, .uni{
+    width: 200px;
+    height: 200px;
+    margin-left: 30px;
+}
+
+ .giometrigp{
+    display: inline-block;
+    width: 200px;
+    margin-left: 30px;
+}
+.gleichungp{
+    display: inline-block;
+    width: 200px;
+    margin-left: 30px;
+
+}
+.integralp{
+     display: inline-block;
+    width: 200px;
+    margin-left: 30px;
+}
+.unip{
+    display: inline-block;
+    width: 200px;
+    margin-left: 30px;
+}
+
+.fr1_2, .fr2_2, .fr3_2,.fr4_2,.fr5_2{
+    display: inline-block;
+    width: 200px;
+    margin-left: 30px;
+    line-height: 0.2;
+}
+.a1_2{
+     
+     width: 200px;
+     margin-left: 30px;
+     margin-right: auto;
+}
+.a2_2{
+
+width: 200px;
+margin-left: 185px;
+margin-right: auto;
+}
+.a3_2{
+ margin-left:185px ;
+ margin-right: auto;
+ width: 200px;
+}
+.a4_2{
+ margin-left: 185px;
+ margin-right: auto;
+ width: 200px;
+}
+.a5_2{
+margin-left: 185px;
+margin-right: auto;
+width: 200px;
+}
+/* mathe fertig*/
+
+.fussbal{
+     margin-top: 130px;
+}
+.form{
+    height: 250px;
+    width: 94%;
+    background-color: rgb(223, 187, 144);
+    margin-top: 150px;
+    margin-left: 37px;
+    margin-bottom: 60px;
+}
+.form, .paragraf, .paragraf1, .paragraf2, .paragrafh{
+    text-align: center;
+    
+}
